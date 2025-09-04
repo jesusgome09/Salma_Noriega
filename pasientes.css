@@ -1,20 +1,23 @@
-/* --- Página Paciente más pro --- */
 .paciente-card {
   max-width: 700px;
   padding: 35px 40px;
   border-radius: 16px;
   background: #fff;
-  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
   animation: fadeIn 0.6s ease-in-out;
 }
 
-/* Animación de entrada */
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-/* Header */
 .card-header {
   display: flex;
   align-items: center;
@@ -28,7 +31,6 @@
   color: #222;
 }
 
-/* Texto intro */
 .intro {
   font-size: 16px;
   color: #444;
@@ -36,7 +38,6 @@
   line-height: 1.6;
 }
 
-/* Secciones */
 .sections {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -49,13 +50,13 @@
   border-radius: 12px;
   padding: 25px;
   text-align: left;
-  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
   transition: all 0.3s ease;
 }
 
 .section:hover {
   transform: translateY(-6px) scale(1.02);
-  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
 }
 
 .section i {
@@ -76,7 +77,6 @@
   line-height: 1.4;
 }
 
-/* Logo */
 .logo {
   width: 60px;
   height: 60px;
@@ -88,10 +88,9 @@
   color: white;
   font-size: 28px;
   font-weight: bold;
-  box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
 }
 
-/* Body con fondo */
 body {
   min-height: 100vh;
   display: flex;
@@ -99,7 +98,5 @@ body {
   align-items: center;
   background: url("Fondo.jpg") no-repeat center center/cover;
   position: relative;
-  padding: 20px; /* evita que en móvil se pegue a los bordes */
+  padding: 20px;
 }
-
-
